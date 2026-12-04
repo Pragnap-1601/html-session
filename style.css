@@ -1,0 +1,12 @@
+*{
+    
+    margin:100;
+    padding:50; 
+}
+body{
+    background-color: blanchedalmond;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1,h3{
+    color:aqua;
+}
